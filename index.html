@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SafeguardX | Gated by Intelligence</title>
+
+<style>
+/* Global ----------------------------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #ffffff;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+/* Header ----------------------------- */
+header {
+    background: #fff;
+    padding: 50px 8%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    border-bottom: 1px solid #e8f5e9;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Logo Container */
+.logo-animated {
+    width: 180px;
+    height: 180px;
+    border-radius: 18px;
+
+    /* Floating */
+    animation: floaty 4s ease-in-out infinite;
+
+    /* 3D Hover Tilt */
+    transition: transform .4s ease, box-shadow .4s ease;
+
+    /* Glow */
+    box-shadow: 0 0 25px rgba(67,160,71,0.35),
+                0 0 45px rgba(67,160,71,0.25);
+
+    /* Soft Rotation */
+    animation: floaty 4s ease-in-out infinite,
+               slowRotate 22s linear infinite;
+}
+
+/* Hover Effects */
+.logo-animated:hover {
+    transform: rotateX(9deg) rotateY(-9deg) scale(1.05);
+    box-shadow: 0 0 40px rgba(67,160,71,0.55),
+                0 0 80px rgba(67,160,71,0.35);
+}
+
+/* Shine Sweep Overlay */
+.logo-animated::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 120%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.6), transparent);
+    transform: skewX(-20deg);
+    animation: shineSweep 4s infinite;
+}
+
+/* Section ----------------------------- */
+.section {
+    padding: 80px 8%;
+}
+
+/* Developer Tag */
+.dev-tag {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2e7d32;
+}
+
+.dev-tag span {
+    color: #1b5e20;
+}
+
+/* Timer box */
+.timer-box {
+    margin-top: 25px;
+    background: #e8f5e9;
+    border-left: 6px solid #43a047;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1b5e20;
+    display: inline-block;
+    box-shadow: 0 6px 18px rgba(67,160,71,0.20);
+}
+
+/* Phases ------------------------------ */
+.phases {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.phase {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 6px solid #b2dfdb;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    transition: all .3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.phase:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+.phase.complete {
+    background: #e8f5e9;
+    border-left-color: #43a047;
+}
+
+.phase h3 {
+    margin: 0 0 10px;
+    color: #2e7d32;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* Footer ------------------------------- */
+footer {
+    background: #1b5e20;
+    color: #fff;
+    padding: 40px 8%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer .dev {
+    opacity: 0.9;
+    margin-top: 10px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo-holder" style="position:relative;">
+        <img class="logo-animated" 
+             src="https://raw.githubusercontent.com/Cyberwalaguy/FIVE-M-HACK/main/PHOTO-2025-06-21-03-20-17.jpg" 
+             alt="SafeguardX Logo">
+    </div>
+
+    <div>
+        <h1>SafeguardX</h1>
+        <p>Gated by Intelligence</p>
+    </div>
+</header>
+
+<!-- MAIN SECTION -->
+<section class="section">
+    <div class="dev-tag">
+        Developer: <span>Preet Chaudhary</span> • BCA AI & ML • Galgotias University
+    </div>
+
+    <h2 style="font-size:34px;color:#2e7d32;margin-top:12px;">Welcome to <span class="highlight">SafeguardX</span></h2>
+
+    <p>
+        SafeguardX is progressing through a structured seven-phase development cycle. Each stage is crafted with precision for a premium and powerful evolution.
+    </p>
+
+    <div class="timer-box">
+        ⏳ Launch in: <span id="timer">Loading...</span>
+    </div>
+
+    <h2 style="margin-top:60px;color:#2e7d32;font-weight:900;">Development Phases</h2>
+
+    <div class="phases">
+        <div class="phase complete">
+            <h3>Phase 1 — Core Concept</h3>
+            <p>Foundational architecture and structural planning completed.</p>
+        </div>
+
+        <div class="phase complete">
+            <h3>Phase 2 — Blueprint Creation</h3>
+            <p>Technical mapping, workflow structure, and pipeline planning completed.</p>
+        </div>
+
+        <div class="phase">
+            <h3>Phase 3 — AI Intelligence Layer</h3>
+            <p>Construction of reasoning and adaptive logic modules.</p>
+        </div>
+
+        <div class="phase">
+            <h3>Phase 4 — Data Processing Pipeline</h3>
+            <p>Integration of streams, connectors, and computation units.</p>
+        </div>
+
+        <div class="phase">
+            <h3>Phase 5 — Infrastructure Deployment</h3>
+            <p>Cloud systems, backend setup, and optimization phase.</p>
+        </div>
+
+        <div class="phase">
+            <h3>Phase 6 — Security Validation</h3>
+            <p>Testing, improvement, and system hardening procedures.</p>
+        </div>
+
+        <div class="phase">
+            <h3>Phase 7 — Public Launch</h3>
+            <p>Final polish and official product rollout.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h3>SafeguardX © 2025</h3>
+    <p class="dev">Developed by Preet Chaudhary • BCA AI & ML • Galgotias University</p>
+</footer>
+
+<!-- TIMER SCRIPT -->
+<script>
+// Countdown Timer - 364 days
+const launchDate = new Date();
+launchDate.setDate(launchDate.getDate() + 364);
+
+function updateTimer() {
+    const now = new Date();
+    const diff = launchDate - now;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("timer").innerHTML =
+        `${days} Days : ${hours} Hours : ${minutes} Min : ${seconds} Sec`;
+}
+
+setInterval(updateTimer, 1000);
+</script>
+
+</body>
+</html>
